@@ -1,86 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2612.03493",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.03696",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.02814",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.04148",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.02691",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742407.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742325.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742297.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742340.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742418.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742241.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742258.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742316.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742201.shtml",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742428.shtml",
-      "date": "2026-12-04"
-    },
-    {
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "date": "2026-12-05"
     },
@@ -639,6 +559,82 @@
     {
       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747143.shtml",
       "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747589.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747420.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747435.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747587.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747599.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747568.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747497.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747543.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747519.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747525.shtml",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747558.shtml",
+      "date": "2026-12-12"
     }
   ]
 }
